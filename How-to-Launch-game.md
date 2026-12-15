@@ -1,0 +1,1 @@
+C:\Windows\System32\conhost.exe use this and launch game
